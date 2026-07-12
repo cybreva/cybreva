@@ -1,7 +1,7 @@
 # Hi, I'm Tanmay 👋
 
 ```cpp
-while(alive)
+while (alive)
 {
     learn();
     build();
@@ -11,11 +11,13 @@ while(alive)
 
 ## 🚀 About Me
 
-* 🐧 Linux Enthusiast
-* 💻 Learning C++ and Software Development
-* 📚 Preparing for Data Structures & Algorithms
-* 🔧 Building projects while learning
-* 🌱 Believer in learning by doing
+* 🐧 Linux enthusiast who enjoys working from the terminal.
+* 💻 Currently learning C++ and Data Structures & Algorithms.
+* 🧠 Believe in understanding concepts instead of memorizing solutions.
+* 🔨 Building projects alongside learning.
+* 📈 Documenting my journey through GitHub commits.
+
+---
 
 ## 🛠 Tech Stack
 
@@ -32,96 +34,136 @@ while(alive)
 * GitHub
 * VSCodium
 * Bash
+* GNU G++
 
-### Operating Systems
+### Operating System
 
 * Ubuntu Linux
-* Linux-based environments
 
-## 💻 My Setup
+---
 
-### Desktop
+## 💻 Development Environment
 
 ```text
+Desktop
+-------
 Dell OptiPlex 3050
 Intel Core i3-7100
 8 GB RAM
-Intel HD 630 Graphics
-1 TB Storage
-```
+Intel HD Graphics 630
+1 TB HDD
 
-### Software
-
-```text
+Software
+--------
 OS      : Ubuntu 26.04 LTS
 Editor  : VSCodium
 Shell   : Bash
+Compiler: GNU G++
 ```
 
-## 📂 Current Repositories
+---
 
-### DSA-CPP
+## 📂 Featured Repositories
 
-My C++ learning repository containing:
+### 📌 DSA-CPP
 
-* C++ Basics
-* Loops
-* Conditionals
-* Switch Case
+My primary repository where I document my C++ and DSA learning journey.
+
+Topics covered include:
+
+* C++ Fundamentals
+* Functions
+* Arrays
 * Pattern Printing
-* Mini Projects
-* DSA Preparation
+* STL
+* Object-Oriented Programming
+* Problem Solving
+* Mini Challenges
+* DSA Practice
 
-### ADMINCALC
+---
 
-A menu-driven calculator project built in C featuring admin and user functionality.
+### 📌 ADMINCALC
 
-## 🎯 Current Roadmap
+A menu-driven calculator built in C featuring separate admin and user functionality.
+
+---
+
+## 🎯 Current Learning Roadmap
 
 ```text
-C ✅
+C                     ✅ Completed
 
-C++ 🔄
-│
-├── Basics ✅
-├── Loops ✅
-├── Functions ⏳
-├── Arrays ⏳
-├── OOP ⏳
-├── STL ⏳
-└── Projects ⏳
+C++
+├── Basics            ✅
+├── Loops             ✅
+├── Functions         ✅
+├── Arrays            🔄
+├── OOP               🔄
+├── STL               🔄
+└── Projects          ⏳
 
-DSA ⏳
+DSA
+├── Arrays            🔄
+├── Searching         ⏳
+├── Sorting           ⏳
+├── Recursion         ⏳
+├── Linked List       ⏳
+├── Stack             ⏳
+├── Queue             ⏳
+├── Trees             ⏳
+├── Graphs            ⏳
+└── Dynamic Programming ⏳
 ```
 
-## 🔥 Current Projects
+---
 
+## 🚀 Current Projects
+
+* Bank Management System (C++)
+* Library Management System
+* ATM System
 * BMI Calculator
-* ATM Program
 * Mini Calculator
-* C++ Practice Programs
+* Daily DSA Practice
+
+---
+
+## 📊 Current Focus
+
+* Strengthening DSA fundamentals
+* Writing clean C++ code
+* Improving problem-solving skills
+* Building consistency through daily Git commits
+
+---
 
 ## 📈 Git Philosophy
 
 ```text
-Write Code
-↓
-Break Code
-↓
-Fix Code
-↓
-Commit Code
-↓
+Think
+   ↓
+Code
+   ↓
+Debug
+   ↓
+Learn
+   ↓
+Commit
+   ↓
 Repeat
 ```
 
+---
+
 ## ☕ Fun Facts
 
-* Linux user by choice.
-* Prefer terminals over fancy software.
-* Learning in public through GitHub commits.
-* Trying to become better than yesterday.
+* 🐧 Linux user by choice.
+* ⚡ Prefer terminals over heavy IDEs.
+* 📝 Learning in public through GitHub.
+* 🚀 Believe consistency beats intensity.
 
 ---
 
-> "Small commits every day beat big plans someday."
+> **"Small improvements every day become big results over time."**
+
