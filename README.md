@@ -8,6 +8,16 @@ while (alive)
     improve();
 }
 ```
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=cybreva&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/cybreva)
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=cybreva&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cybreva&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/cybreva)
+
+![Profile Views](https://komarev.com/ghpvc/?username=cybreva&label=Profile%20Views&color=0e75b6&style=flat)
+
+![GitHub followers](https://img.shields.io/github/followers/cybreva?style=for-the-badge)
+![GitHub User's stars](https://img.shields.io/github/stars/cybreva?affiliations=OWNER&style=for-the-badge)
 
 ## 🚀 About Me
 
