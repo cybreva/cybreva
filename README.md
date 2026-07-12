@@ -8,28 +8,37 @@ while (alive)
     improve();
 }
 ```
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=cybreva&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/cybreva)
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=cybreva&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+<div align="center">
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cybreva&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/cybreva)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=cybreva\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)](https://github.com/cybreva)
 
-![Profile Views](https://komarev.com/ghpvc/?username=cybreva&label=Profile%20Views&color=0e75b6&style=flat)
+[![GitHub Streak](https://streak-stats.demolab.com?user=cybreva\&theme=tokyonight\&hide_border=true)](https://git.io/streak-stats)
 
-![GitHub followers](https://img.shields.io/github/followers/cybreva?style=for-the-badge)
-![GitHub User's stars](https://img.shields.io/github/stars/cybreva?affiliations=OWNER&style=for-the-badge)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cybreva\&layout=compact\&theme=tokyonight\&hide_border=true)](https://github.com/cybreva)
 
-## 🚀 About Me
+![Profile Views](https://komarev.com/ghpvc/?username=cybreva\&label=Profile%20Views\&color=0e75b6\&style=flat)
 
-* 🐧 Linux enthusiast who enjoys working from the terminal.
-* 💻 Currently learning C++ and Data Structures & Algorithms.
-* 🧠 Believe in understanding concepts instead of memorizing solutions.
-* 🔨 Building projects alongside learning.
-* 📈 Documenting my journey through GitHub commits.
+![Followers](https://img.shields.io/github/followers/cybreva?style=for-the-badge\&logo=github)
+![Stars](https://img.shields.io/github/stars/cybreva?affiliations=OWNER\&style=for-the-badge\&logo=github)
+![Linux](https://img.shields.io/badge/Linux-Ubuntu-E95420?style=for-the-badge\&logo=ubuntu\&logoColor=white)
+![Editor](https://img.shields.io/badge/Editor-VSCodium-2F80ED?style=for-the-badge\&logo=vscodium\&logoColor=white)
+
+</div>
 
 ---
 
-## 🛠 Tech Stack
+# 🚀 About Me
+
+* 🐧 Linux enthusiast.
+* 💻 Learning **C++**, **Data Structures & Algorithms**, and Software Development.
+* 📚 Building strong programming fundamentals through hands-on practice.
+* 🔨 Learning by building projects instead of memorizing solutions.
+* 📈 Documenting my learning journey with daily GitHub commits.
+
+---
+
+# 🛠 Tech Stack
 
 ### Languages
 
@@ -52,7 +61,7 @@ while (alive)
 
 ---
 
-## 💻 Development Environment
+# 💻 Development Environment
 
 ```text
 Desktop
@@ -65,90 +74,90 @@ Intel HD Graphics 630
 
 Software
 --------
-OS      : Ubuntu 26.04 LTS
-Editor  : VSCodium
-Shell   : Bash
-Compiler: GNU G++
+OS       : Ubuntu 26.04 LTS
+Editor   : VSCodium
+Shell    : Bash
+Compiler : GNU G++
 ```
 
 ---
 
-## 📂 Featured Repositories
+# 📂 Featured Repositories
 
-### 📌 DSA-CPP
+## 📌 DSA-CPP
 
-My primary repository where I document my C++ and DSA learning journey.
+A repository documenting my C++ and Data Structures & Algorithms learning journey.
 
-Topics covered include:
+Topics include:
 
 * C++ Fundamentals
 * Functions
 * Arrays
 * Pattern Printing
-* STL
 * Object-Oriented Programming
+* STL (In Progress)
 * Problem Solving
 * Mini Challenges
-* DSA Practice
+* Daily DSA Practice
 
 ---
 
-### 📌 ADMINCALC
+## 📌 ADMINCALC
 
-A menu-driven calculator built in C featuring separate admin and user functionality.
+A menu-driven calculator written in C featuring separate Admin and User functionality.
 
 ---
 
-## 🎯 Current Learning Roadmap
+# 🎯 Current Learning Roadmap
 
 ```text
-C                     ✅ Completed
+C                      ✅ Completed
 
 C++
-├── Basics            ✅
-├── Loops             ✅
-├── Functions         ✅
-├── Arrays            🔄
-├── OOP               🔄
-├── STL               🔄
-└── Projects          ⏳
+├── Basics             ✅
+├── Loops              ✅
+├── Functions          ✅
+├── Arrays             🔄
+├── OOP                🔄
+├── STL                ⏳
+└── Projects           ⏳
 
 DSA
-├── Arrays            🔄
-├── Searching         ⏳
-├── Sorting           ⏳
-├── Recursion         ⏳
-├── Linked List       ⏳
-├── Stack             ⏳
-├── Queue             ⏳
-├── Trees             ⏳
-├── Graphs            ⏳
+├── Arrays             🔄
+├── Searching          ⏳
+├── Sorting            ⏳
+├── Recursion          ⏳
+├── Linked List        ⏳
+├── Stack              ⏳
+├── Queue              ⏳
+├── Trees              ⏳
+├── Graphs             ⏳
 └── Dynamic Programming ⏳
 ```
 
 ---
 
-## 🚀 Current Projects
+# 🚀 Current Projects
 
-* Bank Management System (C++)
-* Library Management System
-* ATM System
-* BMI Calculator
-* Mini Calculator
-* Daily DSA Practice
+* 🏦 Bank Management System
+* 📚 Library Management System
+* 🧮 Admin Calculator
+* 🏧 ATM System
+* ⚖️ BMI Calculator
+* 💻 Daily C++ & DSA Practice
 
 ---
 
-## 📊 Current Focus
+# 📊 Current Focus
 
 * Strengthening DSA fundamentals
-* Writing clean C++ code
+* Writing clean and readable C++ code
 * Improving problem-solving skills
-* Building consistency through daily Git commits
+* Maintaining consistency through Git commits
 
 ---
 
-## 📈 Git Philosophy
+# 📈 Git Philosophy
 
 ```text
 Think
@@ -166,14 +175,14 @@ Repeat
 
 ---
 
-## ☕ Fun Facts
+# ☕ Fun Facts
 
 * 🐧 Linux user by choice.
 * ⚡ Prefer terminals over heavy IDEs.
 * 📝 Learning in public through GitHub.
 * 🚀 Believe consistency beats intensity.
+* 💚 Every commit represents something new I learned.
 
 ---
 
 > **"Small improvements every day become big results over time."**
-
