@@ -11,12 +11,6 @@ while (alive)
 
 <div align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=cybreva\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)](https://github.com/cybreva)
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=cybreva\&theme=tokyonight\&hide_border=true)](https://git.io/streak-stats)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cybreva\&layout=compact\&theme=tokyonight\&hide_border=true)](https://github.com/cybreva)
-
 ![Profile Views](https://komarev.com/ghpvc/?username=cybreva\&label=Profile%20Views\&color=0e75b6\&style=flat)
 
 ![Linux](https://img.shields.io/badge/Linux-Ubuntu-E95420?style=for-the-badge\&logo=ubuntu\&logoColor=white)
@@ -29,6 +23,7 @@ while (alive)
 # 🚀 About Me
 
 * 🐧 Linux enthusiast.
+* 👨‍💻 I enjoy building console-based software that solves real-world workflow problems
 * 💻 Learning **C++**, **Data Structures & Algorithms**, and Software Development.
 * 📚 Building strong programming fundamentals through hands-on practice.
 * 🔨 Learning by building projects instead of memorizing solutions.
