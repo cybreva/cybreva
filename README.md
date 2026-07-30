@@ -19,8 +19,6 @@ while (alive)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=cybreva\&label=Profile%20Views\&color=0e75b6\&style=flat)
 
-![Followers](https://img.shields.io/github/followers/cybreva?style=for-the-badge\&logo=github)
-![Stars](https://img.shields.io/github/stars/cybreva?affiliations=OWNER\&style=for-the-badge\&logo=github)
 ![Linux](https://img.shields.io/badge/Linux-Ubuntu-E95420?style=for-the-badge\&logo=ubuntu\&logoColor=white)
 ![Editor](https://img.shields.io/badge/Editor-VSCodium-2F80ED?style=for-the-badge\&logo=vscodium\&logoColor=white)
 
